@@ -1,0 +1,11 @@
+# Python cache and environments
+__pycache__/
+.pytest_cache/
+.venv/
+env/
+venv/
+
+# Streamlit and editor settings
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
